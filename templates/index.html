@@ -25,9 +25,12 @@
   {% if result %}
   <hr>
   <h2>Validation Result</h2>
-  <div id="validation-result" style="white-space: pre-wrap;">
-    {{ result|safe }}
+  <div id="validation-result-container" style="border: 2px solid #444; padding: 10px; background-color: #f9f9f9;">
+    <div id="validation-result" style="white-space: pre-wrap;">
+      {{ result|safe }}
+    </div>
   </div>
 {% endif %}
 </body>
 </html>
+
